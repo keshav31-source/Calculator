@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+      background-color: #BFDBF7;
+}
+#area{
+    height: 40px;
+    width: 308px;
+    background-color: black;
+    color: white;
+    font-size: 40px;
+}
+h1{
+    font-size: 80px;
+    text-align: center;
+}
+#number{
+    background-color: black;
+    color: white;
+}
+.operator{
+    background-color: orange;
+    color: black;
+}
+
+button{
+    font-size: 70px;
+    border-radius: 8px;
+}
+.container{
+    height: 480px;
+    width: 310px;
+    margin: auto;
+     background-color: grey;
+     border-radius: 10px;
+   
+}
+.r1 button{
+    font-size: 50px;
+}
+ .r1{
+display: flex;
+gap: 18px;
+}
+ .r2{
+display: flex;
+gap: 43px;
+}
+ .r3{
+display: flex;
+gap: 43px;
+}
+ .r4{
+display: flex;
+gap: 43px;
+}
+ .r5{
+display: flex;
+gap: 37px;
+}
